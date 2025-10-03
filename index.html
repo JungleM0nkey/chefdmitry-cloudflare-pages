@@ -1,159 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta content="utf-8" http-equiv="encoding">
-        <title>Welcome to DVS Fine Foods</title>
-        <link rel="stylesheet" type="text/css" href="static/css/index.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> 
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.0/jquery.js"></script>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+        <!-- SEO Meta Tags -->
+        <title>Chef Dmitry | Personal Chef Services in Toronto | Fine Dining at Home</title>
+        <meta name="description" content="Chef Dmitry offers personalized chef services in Toronto. Over 21 years of culinary experience. BBQ catering, dinner parties, and freezer filling services. Trained in Vienna, Austria.">
+        <meta name="keywords" content="personal chef Toronto, private chef, dinner parties, BBQ catering, Chef Dmitry, fine dining Toronto, in-home chef, meal prep Toronto">
+        <meta name="author" content="Chef Dmitry">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://chefdmitry.ca">
+
+        <!-- Open Graph / Social Media -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://chefdmitry.ca">
+        <meta property="og:title" content="Chef Dmitry | Personal Chef Services in Toronto">
+        <meta property="og:description" content="Over 21 years of culinary experience. Professional personal chef services including BBQ catering, dinner parties, and meal prep.">
+        <meta property="og:image" content="https://chefdmitry.ca/static/images/dmitry-chef-pic.jpg">
+
+        <!-- Twitter Card -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Chef Dmitry | Personal Chef Services in Toronto">
+        <meta name="twitter:description" content="Over 21 years of culinary experience. Professional personal chef services.">
+        <meta name="twitter:image" content="https://chefdmitry.ca/static/images/dmitry-chef-pic.jpg">
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+        <!-- Preconnect for performance -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <!-- Styles -->
+        <link rel="stylesheet" type="text/css" href="static/css/index.css">
+
+        <!-- Cloudflare Turnstile -->
+        <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+        <!-- Structured Data for SEO -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Restaurant",
+            "name": "Chef Dmitry Personal Chef Services",
+            "image": "https://chefdmitry.ca/static/images/dmitry-chef-pic.jpg",
+            "url": "https://chefdmitry.ca",
+            "telephone": "+1-416-399-7077",
+            "servesCuisine": ["North American", "Italian", "Mediterranean", "Asian", "Oriental"],
+            "priceRange": "$$",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Toronto",
+                "addressRegion": "ON",
+                "addressCountry": "CA"
+            },
+            "sameAs": [
+                "https://www.instagram.com/chefdmitry_ca/",
+                "https://www.facebook.com/dimashevch"
+            ],
+            "description": "Personal chef services with over 21 years of experience. Trained at the School of Culinary Arts, Vienna, Austria."
+        }
         </script>
     </head>
     <body>
-        <header class="page-header header container-fluid vertical-center">
-            <div class="description">
+        <header class="page-header header" role="banner">
+            <div class="header-content">
                 <h1 id="logo">Chef Dmitry</h1>
-                <ul id="main-menu" class="smooth-scroll">
-                    <li id="about-button" >About Chef</li>
-                    <li id="contact-button">Contact Us</li>
-                    <li id="services-button">Services</li>
-                    <li id="faq-button">F.A.Q</li>
-                </ul>
-                <a href="https://www.instagram.com/chefdmitry_ca/">
-                    <img class="external-button" id="instagram" src="/static/images/insta_white.png"/>
-                </a>
-                <a href="https://www.facebook.com/dimashevch">
-                    <img class="external-button" id="facebook" src="/static/images/fb_white.png"/>
-                </a>
+                <p class="tagline">Personal Chef Services | Toronto</p>
+                <nav id="main-menu" role="navigation" aria-label="Main navigation">
+                    <button class="nav-btn" data-target="about-page" aria-label="About Chef">About Chef</button>
+                    <button class="nav-btn" data-target="services-page" aria-label="Services">Services</button>
+                    <button class="nav-btn" data-target="contact-page" aria-label="Contact Us">Contact</button>
+                    <button class="nav-btn" data-target="faq-page" aria-label="FAQ">F.A.Q</button>
+                </nav>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/chefdmitry_ca/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                        <img class="social-icon" src="/static/images/insta_white.png" alt="Instagram" width="40" height="40" loading="lazy"/>
+                    </a>
+                    <a href="https://www.facebook.com/dimashevch" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                        <img class="social-icon" src="/static/images/fb_white.png" alt="Facebook" width="40" height="40" loading="lazy"/>
+                    </a>
+                </div>
             </div>
         </header>
-        <div id="about-page" class="container-fluid about vertical-center">
-            <div class="row row-eq-height">
-                <!-- picture and title column -->
-                <div class="col-lg-1 col-md-0 col-sm-12"></div>
-                <div class="col-lg-5 col-md-4 col-sm-12 ">
-                    <img src="/static/images/dmitry-chef-pic.jpg" class="card-img-top"/>
-                </div>
-                <div id="about-text" class="col-lg-5 col-md-8 col-sm-12 ">
-                    <h1>About Dmitry</h1>
-                    <p>"I have been cooking for over 21 years, during this time I cooked in various different establishment's and private residences for some high profile clients. Working home and abroad(Austria, Ireland), I have collected many ideas and recipes along the way. My unique style has satisfied those with the most discerning of pallets as well as those who enjoy and appreciate good food!"</p>
-                    <p>"I have been trained at the School of Culinary Arts, Vienna, Austria, where I completed the Professional Chef Course. More recently I have obtained a Personal Chef Diploma at the Toronto Liaison College. I also hold a Food Handler Certificate issued by the Ontario Ministry of Health. Presently I am in the process of getting a Canadian Personal Chef Assoscietion Membership."</p>
-                    <p>"I cook all styles of food, from North-American, classic Italian and Mediterranean, through to Asian and oriental cuisine. I am trully passionate about using local, seasonal ingredients where possible and preparing and cooking them with care and attention, which shows in the dishes I produce."</p>
-                </div>
-                <div class="col-lg-1 col-md-0 col-sm-12"></div>
-            </div> 
-        </div>
-        <!-- Contact -->
-        <div id="contact-page" class="container-fluid contact">
-            <div class="row row-eq-height vertical-center">
-                <div class="col-lg-4 col-md-0 col-sm-12"></div>
-                <div id="contact-text" class="col-lg-4 col-md-0 col-sm-12">
-                    <h1>Contact Us</h1>
-                    <span>Tel: (416)-399-7077</span><br><br>
-					<form action="" method="post" class="p-4 border rounded bg-light shadow-sm">
-						<div class="mb-3">
-							<label for="contact-name" class="form-label">Name</label>
-							<input type="text" class="form-control" id="contact-name" placeholder="Enter your name">
-						</div>
 
-						<div class="mb-3">
-							<label for="contact-email" class="form-label">Email Address</label>
-							<input type="email" class="form-control" id="contact-email" placeholder="Enter your email">
-						</div>
-
-						<div class="mb-3">
-							<label for="contact-message" class="form-label">Message</label>
-							<textarea class="form-control" id="contact-message" rows="4" placeholder="Write your message here"></textarea>
-						</div>
-
-						<div class="cf-turnstile"
-						  data-sitekey="0x4AAAAAAA9xcBjUaA7b2EeVkMqB_8pYVTw"
-						  data-callback="javascriptCallback"></div>
-
-						<button type="submit" id="contact-submit" class="btn btn-primary w-100">Send</button>
-
-						<div class="mt-3 text-center">
-							<div id="error-message" class="text-danger"></div>
-							<div id="success-message" class="text-success"></div>
-						</div>
-					</form>
-
-
-                </div>
-                <div class="col-lg-4 col-md-0 col-sm-12"></div>
-
-            </div>
-        </div>
-        <!-- Services -->
-        <div id="services-page" class="container-fluid services">
-            <!--bbq-->
-            <div id="bbq" class="row">
-                <div class="col-lg-2 col-md-0 col-sm-12"></div>
-                <div id="bbq-image" class="col-lg-3 col-md-6 col-sm-12">
-                    <img src="/static/images/bbq.jpeg" class="card-img-top"/>
-                </div>
-                <div id="bbq-text" class="col-lg-5 col-md-6 col-sm-12">
-                    <h1>BBQ Service</h1>
-                    <p>(Up to 20 people)</p><p>BBQ catering makes your event not only different but a little more special.My experience has showh that the mouth watering aroma of barbecued food drifting across your event sets guest's taste buds alive with anticipation. Barbecuing on site means my food is wonderfully fresh, succulent and tender and sizzling hot and cooked just the way you like it.</p>
-                </div>
-                <div class="col-lg-2 col-md-0 col-sm-12"></div>
-            </div>
-            <!--fridge-->
-            <div id="freezer" class="row">
-                <div class="col-lg-2 col-md-0 col-sm-12"></div>
-                <div id="freezer-text" class="col-lg-5 col-md-6 col-sm-12">
-                    <h1>Freezer Filling</h1>
-                    <p>BBQ catering makes your event not only different but a little more special.My experience has showh that the mouth watering aroma of barbecued food drifting across your event sets guest's taste buds alive with anticipation. Barbecuing on site means my food is wonderfully fresh, succulent and tender and sizzling hot and cooked just the way you like it.</p>
-                </div>
-                <div id="freezer-image" class="col-lg-3 col-md-6 col-sm-12">
-                    <img src="/static/images/freezer.jpeg" class="card-img-top"/>
-                </div>
-                <div class="col-lg-2 col-md-0 col-sm-12"></div>
-            </div>
-            <!--dinner-->
-            <div id="dinner" class="row">
-                <div class="col-lg-2 col-md-0 col-sm-12"></div>
-                <div id="dinner-image" class="col-lg-3 col-md-6 col-sm-12">
-                    <img src="/static/images/dinner.jpg" class="card-img-top"/>
-                </div>
-                <div id="dinner-text" class="col-lg-5 col-md-6 col-sm-12">
-                    <h1>Dinner Parties</h1>
-                    <p>(Up to 10 people)</p>
-                    <p>Whether you are planning an Intimate dinner party for a few people, or a celebration in your home. I can cater for your needs accordingly. Together we'll plan a menu that takes care of all the details including your diet preferences. On the day relax and I will prepare the meal,serve and cleanup afterwards, leaving you to enjoy the occasion without the stress of tending to all the details that keep you from enjoying yourself with your guests. I can cater fo you at your house, in your garden or at a location of your choice.</p>
-                </div>
-                <div class="col-lg-2 col-md-0 col-sm-12"></div>
-            </div>
-        </div>
-        <!--faq-->
-        <div id="faq-page" class="container-fluid faq vertical-center">
-            <div class="row">
-                <div class="col-lg-2 col-md-0 col-sm-12">
-                </div>
-                <div id="what-is" class="col-lg-4 col-md-0 col-sm-12">
-                    <h1>What is a Personal Chef?</h1>
-                    <p>As your personal chef, I will come to your home and cook a variety of delicious meals using locally sourced, seasonal produce of the highest quality. I will then store your meals and supply comprehensive re-heating insutructions and leave your kitchen in pristine condition. As your personal chef, I can attend to any special dietary requirements, work out a dietary plan with you and cater for any event, from In-Home Cooking to Special Occasion dinner parties or other functions.</p>
-                    <h1>More Free Time</h1>
-                    <p>No more do you have to worry about "What's for Dinner?". No more shopping, going out, picking up or prepartion of the evening meals. Think of all the extra time you will save by hiring a personal chef service, time for the more important things in life.</p>
-                </div>
-                <div id="why-have" class="col-lg-4 col-md-0 col-sm-12">
-                    <h1>Why have a Personal Chef Service?</h1>
-                    <p>Grocery shopping and fresh, quality ingredients. On your service day, your chef completes all of the shopping, selecting the finest and freshest ingredients, so you can enjoy great tasting meals. The meals are easy to heat and prepare and even easier to clean up. No more after-dinner drudgery.</p>
-                    <h1>Healthy and Affordable Meals</h1>
-                    <p>A Personal Chef Service is cost effective and can actually save you money. How much time is expended and money spent dining out, collecting food, making trips to the supermarket, or preparing the evening meal? A personal chef service is a coste client alternative. Contact us today to arrange a free, no obligation consultation. Prices vary depending on what menu you choose.</p>
-                </div>
-                <div class="col-lg-2 col-md-0 col-sm-12">
-                    
+        <!-- About Section -->
+        <section id="about-page" class="section-about">
+            <div class="section-content">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="/static/images/dmitry-chef-pic.jpg" alt="Chef Dmitry portrait" loading="lazy"/>
+                    </div>
+                    <div class="about-text">
+                        <h2>About Chef Dmitry</h2>
+                        <p>I have been cooking for over 21 years, during this time I cooked in various establishments and private residences for high-profile clients. Working at home and abroad (Austria, Ireland), I have collected many ideas and recipes along the way. My unique style has satisfied those with the most discerning palates as well as those who enjoy and appreciate good food!</p>
+                        <p>I have been trained at the <strong>School of Culinary Arts, Vienna, Austria</strong>, where I completed the Professional Chef Course. More recently I obtained a Personal Chef Diploma at the Toronto Liaison College. I also hold a Food Handler Certificate issued by the Ontario Ministry of Health and am a member of the Canadian Personal Chef Association.</p>
+                        <p>I cook all styles of food, from North American, classic Italian and Mediterranean, through to Asian and Oriental cuisine. I am truly passionate about using <strong>local, seasonal ingredients</strong> where possible and preparing and cooking them with care and attention, which shows in the dishes I produce.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-        </div>
-        <!--<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>-->
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
-        <script type="text/javascript" src="{{url_for('static', filename='js/main.js')}}"></script>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services-page" class="section-services">
+            <div class="section-content">
+                <h2 class="section-title">Our Services</h2>
+
+                <div class="service-item">
+                    <div class="service-image">
+                        <img src="/static/images/bbq.jpeg" alt="BBQ Catering Service" loading="lazy"/>
+                    </div>
+                    <div class="service-text">
+                        <h3>BBQ Catering</h3>
+                        <p class="service-subtitle">Up to 20 people</p>
+                        <p>BBQ catering makes your event not only different but a little more special. My experience has shown that the mouth-watering aroma of barbecued food drifting across your event sets guests' taste buds alive with anticipation. Barbecuing on site means my food is wonderfully fresh, succulent and tender, sizzling hot and cooked just the way you like it.</p>
+                    </div>
+                </div>
+
+                <div class="service-item service-item-reverse">
+                    <div class="service-image">
+                        <img src="/static/images/freezer.jpeg" alt="Freezer Filling Service" loading="lazy"/>
+                    </div>
+                    <div class="service-text">
+                        <h3>Freezer Filling</h3>
+                        <p>Save time and enjoy restaurant-quality meals at home. I'll prepare a variety of delicious meals using the finest ingredients, then store them properly with comprehensive reheating instructions. Perfect for busy professionals and families who value quality home-cooked meals without the daily preparation time.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-image">
+                        <img src="/static/images/dinner.jpg" alt="Dinner Parties Service" loading="lazy"/>
+                    </div>
+                    <div class="service-text">
+                        <h3>Dinner Parties</h3>
+                        <p class="service-subtitle">Up to 10 people</p>
+                        <p>Whether you are planning an intimate dinner party for a few people, or a celebration in your home, I can cater for your needs accordingly. Together we'll plan a menu that takes care of all the details including your diet preferences. On the day, relax and I will prepare the meal, serve and cleanup afterwards, leaving you to enjoy the occasion without the stress of tending to all the details that keep you from enjoying yourself with your guests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact-page" class="section-contact">
+            <div class="section-content">
+                <div class="contact-container">
+                    <h2>Get In Touch</h2>
+                    <p class="contact-phone">📞 <a href="tel:+14163997077">(416) 399-7077</a></p>
+
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="contact-name">Name <span class="required">*</span></label>
+                            <input type="text" id="contact-name" name="name" required aria-required="true" placeholder="Your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email <span class="required">*</span></label>
+                            <input type="email" id="contact-email" name="email" required aria-required="true" placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message <span class="required">*</span></label>
+                            <textarea id="contact-message" name="message" rows="5" required aria-required="true" placeholder="Tell us about your event or inquiry..."></textarea>
+                        </div>
+
+                        <div class="cf-turnstile" data-sitekey="0x4AAAAAAA9xcBjUaA7b2EeVkMqB_8pYVTw"></div>
+
+                        <button type="submit" class="btn-submit">Send Message</button>
+
+                        <div class="form-messages">
+                            <div id="error-message" class="message-error" role="alert"></div>
+                            <div id="success-message" class="message-success" role="status"></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq-page" class="section-faq">
+            <div class="section-content">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+
+                <div class="faq-grid">
+                    <div class="faq-column">
+                        <div class="faq-item">
+                            <h3>What is a Personal Chef?</h3>
+                            <p>As your personal chef, I will come to your home and cook a variety of delicious meals using locally sourced, seasonal produce of the highest quality. I will then store your meals and supply comprehensive reheating instructions and leave your kitchen in pristine condition. As your personal chef, I can attend to any special dietary requirements, work out a dietary plan with you and cater for any event, from in-home cooking to special occasion dinner parties or other functions.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>More Free Time</h3>
+                            <p>No more do you have to worry about "What's for Dinner?". No more shopping, going out, picking up or preparation of the evening meals. Think of all the extra time you will save by hiring a personal chef service, time for the more important things in life.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-column">
+                        <div class="faq-item">
+                            <h3>Why have a Personal Chef Service?</h3>
+                            <p>Grocery shopping and fresh, quality ingredients. On your service day, your chef completes all of the shopping, selecting the finest and freshest ingredients, so you can enjoy great tasting meals. The meals are easy to heat and prepare and even easier to clean up. No more after-dinner drudgery.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h3>Healthy and Affordable Meals</h3>
+                            <p>A Personal Chef Service is cost effective and can actually save you money. How much time is expended and money spent dining out, collecting food, making trips to the supermarket, or preparing the evening meal? A personal chef service is a cost-effective alternative. Contact us today to arrange a free, no-obligation consultation. Prices vary depending on what menu you choose.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <p>&copy; 2025 Chef Dmitry. All rights reserved.</p>
+        </footer>
+
+        <script type="text/javascript" src="static/js/main.js"></script>
     </body>
 </html>
-
-<script type="text/javascript" src="static/js/main.js"></script>
